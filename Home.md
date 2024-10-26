@@ -4,6 +4,7 @@ Welcome to the **NotificationManager Wiki**! This cross-platform notification ma
 
 - **[Installation](#installation)**
 - **[Usage](#usage)**
+- **[Platform-Specific Notes](#platform-specific-notes)**
 
 ---
 
@@ -57,3 +58,15 @@ To clear all scheduled and delivered notifications, call:
 ```csharp
 NotificationManager.Instance.AllClearNotification();
 ```
+
+---
+
+## Platform-Specific Notes
+
+### Android
+* **Permissions**: Ensure the android.permission.POST_NOTIFICATIONS permission is granted.
+* **Icon Settings**: Customize Android notification icons in `AndroidNotificationHandle.cs`. By default, the small icon is `notify_col`.
+
+### iOS
+* Badge Count: iOS automatically resets the app icon badge when the app is opened. You can manually set the badge count to zero by calling `iOSNotificationCenter.ApplicationBadge = 0` if needed.
+* Foreground Display: Notifications won’t display in the foreground by default. To enable this, adjust the `ShowInForeground` property in `iOSNotificationHandle`.
