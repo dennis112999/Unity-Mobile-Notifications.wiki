@@ -1,6 +1,6 @@
 # NotificationManager Wiki
 
-Welcome to the **NotificationManager Wiki**! This cross-platform notification manager for Unity simplifies scheduling and managing local notifications on both Android and iOS. This guide provides instructions for installation, setup, usage, and advanced configurations.
+Welcome to the **NotificationManager Wiki**! This cross-platform notification manager for Unity simplifies scheduling and managing local notifications on both Android and iOS. This guide provides instructions for installation, usage, and Platform-Specific Notes.
 
 - **[Installation](#installation)**
 - **[Usage](#usage)**
